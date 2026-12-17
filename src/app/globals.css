@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #F8F7F4;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F1EFEA;
+  --color-line: #E7E5E0;
+  --color-ink: #141413;
+  --color-ink-muted: #5C5A55;
+  --color-brand: #0F5C4D;
+  --color-brand-hover: #0B463B;
+  --color-brand-soft: #EAF4F1;
+}
+
+* {
+  border-color: #E7E5E0;
+}
+
+html,
+body {
+  background-color: #F8F7F4;
+  color: #141413;
+}
+
+/* Smooth crisp focus rings */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #0F5C4D;
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
